@@ -1,0 +1,31 @@
+{
+  "id": "dnd5e-npc-icon-header",
+  "title": "DnD5e NPC Header — Icons Only",
+  "description": "Hides the text labels on the dnd5e NPC sheet's top window-header buttons (Translate, Card Template, Active Effects, Data, Cinematic FX, Companions, ...), leaving only their icons. The original label is preserved as a hover tooltip.",
+  "authors": [
+    {
+      "name": "ericwang01129"
+    }
+  ],
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11.315",
+    "maximum": "12"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/style.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system"
+      }
+    ]
+  },
+  "socket": false
+}

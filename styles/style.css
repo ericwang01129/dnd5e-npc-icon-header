@@ -1,0 +1,30 @@
+/*
+ * Icons-only top header bar for dnd5e NPC sheets.
+ *
+ * The marker class `.dnd5e-npc-icon-header` is added to the outer window
+ * element by scripts/main.mjs whenever an NPC actor sheet is rendered.
+ *
+ * Header buttons in Foundry render as:  <a class="header-button"> <i/> Label </a>
+ * The label is a bare text node, so we collapse the button's font-size to 0 to
+ * hide it, then restore a normal size on the icon only.
+ */
+
+.app.window-app.dnd5e-npc-icon-header .window-header .header-button {
+  /* Hide the text node label. */
+  font-size: 0 !important;
+  /* Tighten spacing now that there is no text. */
+  gap: 0 !important;
+}
+
+/* Restore the icon size (covers <i> and any other Font Awesome element). */
+.app.window-app.dnd5e-npc-icon-header .window-header .header-button > i,
+.app.window-app.dnd5e-npc-icon-header .window-header .header-button > [class*="fa-"] {
+  font-size: var(--font-size-14, 0.875rem) !important;
+  margin: 0 !important;
+}
+
+/* Some modules wrap their label in a <span>/<label> instead of a text node. */
+.app.window-app.dnd5e-npc-icon-header .window-header .header-button > span,
+.app.window-app.dnd5e-npc-icon-header .window-header .header-button > label {
+  display: none !important;
+}
